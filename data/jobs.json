@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-11-30 05:30",
+ "updated": "2026-11-30 13:19",
  "count": 4,
  "vacs": [
   {
@@ -100,7 +100,7 @@
  "report": [
   {
    "source": "TNPSC",
-   "status": "ok",
+   "status": "page not readable (ReadTimeout)",
    "added": 0
   },
   {
@@ -155,12 +155,12 @@
   },
   {
    "source": "RRC Southern Railway",
-   "status": "page not readable (ConnectTimeout)",
+   "status": "ok",
    "added": 0
   },
   {
    "source": "IBPS",
-   "status": "ok",
+   "status": "page not readable (SSLError)",
    "added": 0
   },
   {
@@ -179,5 +179,5 @@
    "added": 0
   }
  ],
- "ai_calls": 2
+ "ai_calls": 1
 }
