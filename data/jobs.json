@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-05 05:21",
+ "updated": "2026-12-05 12:49",
  "count": 6,
  "vacs": [
   {
@@ -207,7 +207,7 @@
   {
    "source": "IBPS",
    "status": "ok",
-   "added": 3
+   "added": 0
   },
   {
    "source": "SBI Careers",
@@ -225,5 +225,5 @@
    "added": 0
   }
  ],
- "ai_calls": 4
+ "ai_calls": 0
 }
