@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-06 18:41",
+ "updated": "2026-12-07 03:16",
  "count": 6,
  "vacs": [
   {
@@ -146,7 +146,7 @@
  "report": [
   {
    "source": "TNPSC",
-   "status": "page not readable (ReadTimeout)",
+   "status": "ok",
    "added": 0
   },
   {
