@@ -1,8 +1,8 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-08 22:02",
- "count": 6,
+ "updated": "2026-12-09 08:03",
+ "count": 10,
  "vacs": [
   {
    "org": "MANIT",
@@ -141,6 +141,98 @@
    "source": "auto-page",
    "added": "2026-12-05",
    "id": "a4074c569fc"
+  },
+  {
+   "org": "RCF",
+   "post": "Recruitment of Various Posts",
+   "postTa": "பல்வேறு பணியிடங்களுக்கான நேரடி நியமனம்",
+   "total": "Various",
+   "start": "2026-12-05",
+   "last": "2026-12-21",
+   "qual": "Refer notification",
+   "age": "Refer notification",
+   "fee": "Refer notification",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/rcfvpjul26/",
+   "applyUrl": "https://ibpsreg.ibps.in/rcfvpjul26/",
+   "note": "Online registration closes on 21/12/2026 at 05:00 PM.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2026-12-09",
+   "id": "af438880352"
+  },
+  {
+   "org": "RBI",
+   "post": "Officers in Grade 'A' (DR) (OP) (General) in CSG Cadre - PY 2026",
+   "postTa": "கிரேடு 'A' அதிகாரிகள் (பொதுப்பிரிவு)",
+   "total": "",
+   "start": "2026-12-04",
+   "last": "2026-12-24",
+   "qual": "",
+   "age": "",
+   "fee": "",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+   "applyUrl": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+   "note": "Last date for printing application is 10/01/2027.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2026-12-09",
+   "id": "a8958d7f54d"
+  },
+  {
+   "org": "IPPB",
+   "post": "Cyber Security Experts (On Contract Basis)",
+   "postTa": "சைபர் செக்யூரிட்டி நிபுணர்கள் (ஒப்பந்த அடிப்படையில்)",
+   "total": "Various",
+   "start": "2026-12-05",
+   "last": "2026-12-25",
+   "qual": "",
+   "age": "",
+   "fee": "",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/ippbcsenov26/",
+   "applyUrl": "https://ibpsreg.ibps.in/ippbcsenov26/",
+   "note": "Recruitment is on a contract basis.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2026-12-09",
+   "id": "a81fbab75ef"
+  },
+  {
+   "org": "DPA",
+   "post": "Assistant Executive Engineer (Mech/Civil) & Assistant Traffic Manager Gr-I",
+   "postTa": "உதவி செயற்பொறியாளர் (மெக்/சிவில்) மற்றும் உதவி போக்குவரத்து மேலாளர் நிலை-I",
+   "total": "Not mentioned",
+   "start": "2026-12-05",
+   "last": "2027-01-04",
+   "qual": "Refer notification",
+   "age": "",
+   "fee": "Refer notification",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/dpaaaesep26/",
+   "applyUrl": "https://ibpsreg.ibps.in/dpaaaesep26/",
+   "note": "Last date for printing online application is 19/01/2027.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2026-12-09",
+   "id": "a5f9826a102"
   }
  ],
  "report": [
@@ -207,7 +299,7 @@
   {
    "source": "IBPS",
    "status": "ok",
-   "added": 0
+   "added": 4
   },
   {
    "source": "SBI Careers",
@@ -225,5 +317,5 @@
    "added": 0
   }
  ],
- "ai_calls": 1
+ "ai_calls": 4
 }
