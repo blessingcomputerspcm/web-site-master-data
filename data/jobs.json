@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-11 05:31",
+ "updated": "2026-12-11 20:15",
  "count": 9,
  "vacs": [
   {
@@ -247,7 +247,7 @@
   },
   {
    "source": "UPSC",
-   "status": "page not readable (ConnectionError)",
+   "status": "ok",
    "added": 0
   },
   {
@@ -272,13 +272,13 @@
   },
   {
    "source": "IBPS",
-   "status": "ok",
+   "status": "page not readable (SSLError)",
    "added": 0
   },
   {
    "source": "SBI Careers",
    "status": "ok",
-   "added": 4
+   "added": 0
   },
   {
    "source": "RBI",
@@ -287,9 +287,9 @@
   },
   {
    "source": "Indian Army Agniveer",
-   "status": "page not readable (ConnectTimeout)",
+   "status": "page not readable (ConnectionError)",
    "added": 0
   }
  ],
- "ai_calls": 4
+ "ai_calls": 0
 }
