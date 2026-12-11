@@ -1,78 +1,9 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-10 12:14",
- "count": 10,
+ "updated": "2026-12-11 05:31",
+ "count": 9,
  "vacs": [
-  {
-   "org": "MANIT",
-   "post": "Group B & C Non-Teaching Positions",
-   "postTa": "குரூப் 'பி' & 'சி' கற்பித்தல் அல்லாத பணியிடங்கள்",
-   "total": "Various",
-   "start": "2026-11-13",
-   "last": "2026-12-10",
-   "qual": "Not mentioned in text",
-   "age": "Not mentioned in text",
-   "fee": "Not mentioned in text",
-   "docs": [
-    "Photograph / புகைப்படம்",
-    "Signature / கையொப்பம்"
-   ],
-   "notifyUrl": "https://ibpsreg.ibps.in/manitboct26/",
-   "applyUrl": "https://ibpsreg.ibps.in/manitboct26/",
-   "note": "Last date for printing the submitted application is 25-Dec-2026.",
-   "cat": "bank",
-   "siteId": "s22",
-   "source": "auto-page",
-   "added": "2026-11-13",
-   "id": "a494b836899"
-  },
-  {
-   "org": "SBI",
-   "post": "Specialist Cadre Officers on Regular Basis (Advt No. CRPD/SCO/2026-27/31)",
-   "postTa": "ஸ்பெஷலிஸ்ட் கேடர் அதிகாரிகள் (வழக்கமான பணி)",
-   "total": "Various",
-   "start": "2026-11-20",
-   "last": "2026-12-10",
-   "qual": "Not mentioned in text",
-   "age": "Not mentioned in text",
-   "fee": "Refer notification",
-   "docs": [
-    "Passport size photo / புகைப்படம்",
-    "Signature / கையொப்பம்"
-   ],
-   "notifyUrl": "https://sbi.bank.in/web/careers/current-openings",
-   "applyUrl": "https://ibpsreg.ibps.in/sbifteoct26/",
-   "note": "Last date for printing online application is 25/12/2026.",
-   "cat": "bank",
-   "siteId": "s23",
-   "source": "auto-page",
-   "added": "2026-11-21",
-   "id": "af714e83b09"
-  },
-  {
-   "org": "SBI",
-   "post": "Specialist Cadre Officers on Regular Basis (CRPD/SCO/2026-27/31)",
-   "postTa": "சிறப்பு கேடர் அதிகாரிகள் (Specialist Cadre Officers)",
-   "total": "Various",
-   "start": "2026-11-20",
-   "last": "2026-12-10",
-   "qual": "Refer official notification",
-   "age": "Refer official notification",
-   "fee": "Refer official notification (Pay online by 10/12/2026)",
-   "docs": [
-    "Photograph / புகைப்படம்",
-    "Signature / கையொப்பம்"
-   ],
-   "notifyUrl": "https://sbi.bank.in/web/careers/current-openings",
-   "applyUrl": "https://ibpsreg.ibps.in/sbifteoct26/",
-   "note": "Closure for editing application details is 10/12/2026; last date for printing application is 25/12/2026.",
-   "cat": "bank",
-   "siteId": "s23",
-   "source": "auto-page",
-   "added": "2026-11-21",
-   "id": "a1e8bb03462"
-  },
   {
    "org": "IEB",
    "post": "Management Trainees and Managers",
@@ -212,6 +143,49 @@
    "id": "a81fbab75ef"
   },
   {
+   "org": "SBI",
+   "post": "Specialist Cadre Officer (Circle Defence Banking Advisor / Circle Advisor CAPF)",
+   "postTa": "ஸ்பெஷலிஸ்ட் கேடர் அதிகாரி (சர்க்கிள் டிஃபென்ஸ் பேங்கிங் அட்வைசர் / சர்க்கிள் அட்வைசர் சிஏபிஎஃப்)",
+   "total": "Not Mentioned",
+   "start": "",
+   "last": "2026-12-31",
+   "qual": "Not Mentioned",
+   "age": "Not Mentioned",
+   "fee": "Not Mentioned",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply",
+   "applyUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply",
+   "note": "Engagement of Specialist Cadre Officer on Fixed Term Employment Basis (Advt No. CRPD/SCO/2026-27/33).",
+   "cat": "bank",
+   "siteId": "s23",
+   "source": "auto-page",
+   "added": "2026-12-11",
+   "id": "a379b4b74aa"
+  },
+  {
+   "org": "SBI",
+   "post": "Specialist Cadre Officer - DGM (Incident Response)",
+   "postTa": "ஸ்பெஷலிஸ்ட் கேடர் அதிகாரி - டிஜிஎம் (இன்சிடென்ட் ரெஸ்பான்ஸ்)",
+   "total": "Not Mentioned",
+   "start": "",
+   "last": "2026-12-31",
+   "qual": "",
+   "age": "",
+   "fee": "",
+   "docs": [],
+   "notifyUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
+   "applyUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
+   "note": "Engagement on Fixed Term Employment Basis (Advertisement No: CRPD/SCO/2026-27/35).",
+   "cat": "bank",
+   "siteId": "s23",
+   "source": "auto-page",
+   "added": "2026-12-11",
+   "id": "a53a75f22aa"
+  },
+  {
    "org": "DPA",
    "post": "Assistant Executive Engineer (Mech/Civil) & Assistant Traffic Manager Gr-I",
    "postTa": "உதவி செயற்பொறியாளர் (மெக்/சிவில்) மற்றும் உதவி போக்குவரத்து மேலாளர் நிலை-I",
@@ -273,7 +247,7 @@
   },
   {
    "source": "UPSC",
-   "status": "ok",
+   "status": "page not readable (ConnectionError)",
    "added": 0
   },
   {
@@ -304,7 +278,7 @@
   {
    "source": "SBI Careers",
    "status": "ok",
-   "added": 0
+   "added": 4
   },
   {
    "source": "RBI",
@@ -317,5 +291,5 @@
    "added": 0
   }
  ],
- "ai_calls": 0
+ "ai_calls": 4
 }
