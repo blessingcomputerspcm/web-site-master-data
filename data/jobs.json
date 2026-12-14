@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-14 09:51",
+ "updated": "2026-12-15 03:47",
  "count": 8,
  "vacs": [
   {
@@ -249,7 +249,7 @@
   },
   {
    "source": "IBPS",
-   "status": "page not readable (ConnectionError)",
+   "status": "page not readable (ConnectTimeout)",
    "added": 0
   },
   {
