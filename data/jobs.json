@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-17 12:35",
+ "updated": "2026-12-17 19:42",
  "count": 7,
  "vacs": [
   {
@@ -166,7 +166,7 @@
  "report": [
   {
    "source": "TNPSC",
-   "status": "ok",
+   "status": "page not readable (ReadTimeout)",
    "added": 0
   },
   {
@@ -206,7 +206,7 @@
   },
   {
    "source": "SSC",
-   "status": "ok",
+   "status": "page not readable (ConnectTimeout)",
    "added": 0
   },
   {
@@ -226,7 +226,7 @@
   },
   {
    "source": "IBPS",
-   "status": "page not readable (ConnectTimeout)",
+   "status": "ok",
    "added": 0
   },
   {
@@ -245,5 +245,5 @@
    "added": 0
   }
  ],
- "ai_calls": 0
+ "ai_calls": 1
 }
