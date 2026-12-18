@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-19 01:10",
+ "updated": "2026-12-19 05:02",
  "count": 9,
  "vacs": [
   {
@@ -267,7 +267,7 @@
   },
   {
    "source": "RRC Southern Railway",
-   "status": "ok",
+   "status": "page not readable (ConnectTimeout)",
    "added": 0
   },
   {
