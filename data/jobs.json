@@ -1,32 +1,9 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-20 19:49",
- "count": 9,
+ "updated": "2026-12-21 00:44",
+ "count": 8,
  "vacs": [
-  {
-   "org": "SBI",
-   "post": "Specialist Cadre Officers (Rajbhasha Adhikari (JMGS-I))",
-   "postTa": "ஸ்பெஷலிஸ்ட் கேடர் ஆபிசர் (ராஜ்பாஷா அதிகாரி)",
-   "total": "Not Mentioned",
-   "start": "2026-11-30",
-   "last": "2026-12-20",
-   "qual": "",
-   "age": "",
-   "fee": "",
-   "docs": [
-    "Photograph / புகைப்படம்",
-    "Signature / கையொப்பம்"
-   ],
-   "notifyUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
-   "applyUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
-   "note": "Advertisement No. CRPD/SCO/2026-27/32. Last date for printing application is 04/01/2027.",
-   "cat": "bank",
-   "siteId": "s22",
-   "source": "auto-page",
-   "added": "2026-12-05",
-   "id": "a4074c569fc"
-  },
   {
    "org": "RCF",
    "post": "Recruitment of Various Posts",
