@@ -1,8 +1,8 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-23 19:08",
- "count": 8,
+ "updated": "2026-12-24 01:28",
+ "count": 9,
  "vacs": [
   {
    "org": "RBI",
@@ -184,6 +184,28 @@
    "source": "auto-page",
    "added": "2026-12-23",
    "id": "aba9f9dda6c"
+  },
+  {
+   "org": "RRC Southern Railway",
+   "post": "GDCE 2026 (ALP, Technician, JE, NTPC & Other Posts)",
+   "postTa": "ஜிடிசிஇ 2026 (ஏஎல்பி, டெக்னீசியன், ஜூனியர் இன்ஜினியர், என்டிபிசி மற்றும் பிற பணியிடங்கள்)",
+   "total": "438",
+   "start": "2026-12-23",
+   "last": "2027-01-22",
+   "qual": "Prescribed educational qualification as per post (Refer Annexure-A)",
+   "age": "18 to 42 years for UR, 45 years for OBC, 47 years for SC/ST (as on 01.01.2027)",
+   "fee": "Not mentioned",
+   "docs": [
+    "Proof of Date of Birth (SSLC / Matriculation Certificate) / பிறந்த தேதி சான்றிதழ் (10-ஆம் வகுப்பு சான்றிதழ்)"
+   ],
+   "notifyUrl": "https://www.rrcmas.in/downloads/SR-GDCE-FINAL-122026.pdf",
+   "applyUrl": "https://www.rrcmas.in",
+   "note": "Only regular employees of Southern Railway and ICF are eligible to apply (RPF/RPSF excluded).",
+   "cat": "rail",
+   "siteId": "s21",
+   "source": "auto-page",
+   "added": "2026-12-24",
+   "id": "af68fd117a4"
   }
  ],
  "report": [
@@ -245,7 +267,7 @@
   {
    "source": "RRC Southern Railway",
    "status": "ok",
-   "added": 0
+   "added": 1
   },
   {
    "source": "IBPS",
@@ -255,7 +277,7 @@
   {
    "source": "SBI Careers",
    "status": "ok",
-   "added": 1
+   "added": 0
   },
   {
    "source": "RBI",
@@ -268,5 +290,5 @@
    "added": 0
   }
  ],
- "ai_calls": 4
+ "ai_calls": 2
 }
