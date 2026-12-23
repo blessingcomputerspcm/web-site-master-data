@@ -1,8 +1,8 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-23 11:17",
- "count": 7,
+ "updated": "2026-12-23 19:08",
+ "count": 8,
  "vacs": [
   {
    "org": "RBI",
@@ -161,6 +161,29 @@
    "source": "auto-page",
    "added": "2026-12-18",
    "id": "aeb59f1af52"
+  },
+  {
+   "org": "SBI",
+   "post": "Specialist Cadre Officer (Market Research Analyst / Process Analyst)",
+   "postTa": "ஸ்பெஷலிஸ்ட் கேடர் அதிகாரி (Specialist Cadre Officer)",
+   "total": "Various",
+   "start": "2026-12-22",
+   "last": "2027-01-11",
+   "qual": "",
+   "age": "",
+   "fee": "",
+   "docs": [
+    "Passport size photo / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-37/apply",
+   "applyUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-37/apply",
+   "note": "Engagement on Fixed Term Employment Basis (Advt No. CRPD/SCO/2026-27/37).",
+   "cat": "bank",
+   "siteId": "s23",
+   "source": "auto-page",
+   "added": "2026-12-23",
+   "id": "aba9f9dda6c"
   }
  ],
  "report": [
@@ -232,7 +255,7 @@
   {
    "source": "SBI Careers",
    "status": "ok",
-   "added": 0
+   "added": 1
   },
   {
    "source": "RBI",
@@ -241,9 +264,9 @@
   },
   {
    "source": "Indian Army Agniveer",
-   "status": "page not readable (ConnectionError)",
+   "status": "page not readable (ConnectTimeout)",
    "added": 0
   }
  ],
- "ai_calls": 1
+ "ai_calls": 4
 }
