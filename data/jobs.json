@@ -1,32 +1,9 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-24 21:09",
- "count": 9,
+ "updated": "2026-12-25 02:47",
+ "count": 12,
  "vacs": [
-  {
-   "org": "RBI",
-   "post": "Officers in Grade 'A' (DR) (OP) (General) in CSG Cadre - PY 2026",
-   "postTa": "கிரேடு 'A' அதிகாரிகள் (பொதுப்பிரிவு)",
-   "total": "",
-   "start": "2026-12-04",
-   "last": "2026-12-24",
-   "qual": "",
-   "age": "",
-   "fee": "",
-   "docs": [
-    "Photograph / புகைப்படம்",
-    "Signature / கையொப்பம்"
-   ],
-   "notifyUrl": "https://ibpsreg.ibps.in/rbiocsgaug26/",
-   "applyUrl": "https://ibpsreg.ibps.in/rbiocsgaug26/",
-   "note": "Last date for printing application is 10/01/2027.",
-   "cat": "bank",
-   "siteId": "s22",
-   "source": "auto-page",
-   "added": "2026-12-09",
-   "id": "a8958d7f54d"
-  },
   {
    "org": "IPPB",
    "post": "Cyber Security Experts (On Contract Basis)",
@@ -140,6 +117,29 @@
    "id": "a5f9826a102"
   },
   {
+   "org": "RCF",
+   "post": "Operator (Chemical) Trainee",
+   "postTa": "ஆபரேட்டர் (கெமிக்கல்) டிரெய்னி",
+   "total": "Not Mentioned",
+   "start": "2026-12-23",
+   "last": "2027-01-06",
+   "qual": "Refer notification",
+   "age": "",
+   "fee": "",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/rcflocedec26/",
+   "applyUrl": "https://ibpsreg.ibps.in/rcflocedec26/",
+   "note": "Last date for printing application is 21/01/2027.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2026-12-25",
+   "id": "a59e703fd9e"
+  },
+  {
    "org": "NSC",
    "post": "Direct Recruitment of Various Posts (Advt No. RECTT/2/NSC/2026)",
    "postTa": "பல்வேறு பணியிடங்களுக்கான நேரடி நியமனம் (அறிவிக்கை எண். RECTT/2/NSC/2026)",
@@ -163,6 +163,29 @@
    "id": "aeb59f1af52"
   },
   {
+   "org": "RCF",
+   "post": "Officer (Finance) E1 Grade",
+   "postTa": "அலுவலர் (நிதி) E1 நிலை",
+   "total": "",
+   "start": "2026-12-24",
+   "last": "2027-01-09",
+   "qual": "",
+   "age": "",
+   "fee": "",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/rcffodec26/",
+   "applyUrl": "https://ibpsreg.ibps.in/rcffodec26/",
+   "note": "Online fee payment and editing application details close on 09/01/2027.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2026-12-25",
+   "id": "a1cfec95cb7"
+  },
+  {
    "org": "SBI",
    "post": "Specialist Cadre Officer (Market Research Analyst / Process Analyst)",
    "postTa": "ஸ்பெஷலிஸ்ட் கேடர் அதிகாரி (Specialist Cadre Officer)",
@@ -184,6 +207,52 @@
    "source": "auto-page",
    "added": "2026-12-23",
    "id": "aba9f9dda6c"
+  },
+  {
+   "org": "NABARD",
+   "post": "Assistant Manager in Grade 'A' (RDBS / Rajbhasha / Protocol & Security)",
+   "postTa": "உதவி மேலாளர் (கிரேடு 'A')",
+   "total": "Not mentioned",
+   "start": "2026-12-23",
+   "last": "2027-01-11",
+   "qual": "Refer notification",
+   "age": "Refer notification",
+   "fee": "Refer notification",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
+   "applyUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
+   "note": "Last date for editing application details and online fee payment is 11/01/2027.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2026-12-25",
+   "id": "a2c055ab91a"
+  },
+  {
+   "org": "Canara Bank",
+   "post": "Internal Ombudsman and Chief Digital Officer (Contract Basis)",
+   "postTa": "உள் குறைதீர்ப்பாளர் மற்றும் தலைமை டிஜிட்டல் அதிகாரி (ஒப்பந்த அடிப்படை)",
+   "total": "Not mentioned",
+   "start": "2026-12-24",
+   "last": "2027-01-14",
+   "qual": "Refer official notification",
+   "age": "Refer official notification",
+   "fee": "Refer official notification",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/cabocdonov26/",
+   "applyUrl": "https://ibpsreg.ibps.in/cabocdonov26/",
+   "note": "Engagement is on contract basis; fee payment closes on 14/01/2027.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2026-12-25",
+   "id": "ae34e23de6f"
   },
   {
    "org": "RRC Southern Railway",
@@ -266,13 +335,13 @@
   },
   {
    "source": "RRC Southern Railway",
-   "status": "ok",
+   "status": "page not readable (ConnectTimeout)",
    "added": 0
   },
   {
    "source": "IBPS",
    "status": "ok",
-   "added": 0
+   "added": 4
   },
   {
    "source": "SBI Careers",
@@ -290,5 +359,5 @@
    "added": 0
   }
  ],
- "ai_calls": 1
+ "ai_calls": 4
 }
