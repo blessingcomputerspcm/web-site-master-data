@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-24 01:28",
+ "updated": "2026-12-24 05:42",
  "count": 9,
  "vacs": [
   {
@@ -267,7 +267,7 @@
   {
    "source": "RRC Southern Railway",
    "status": "ok",
-   "added": 1
+   "added": 0
   },
   {
    "source": "IBPS",
@@ -290,5 +290,5 @@
    "added": 0
   }
  ],
- "ai_calls": 2
+ "ai_calls": 1
 }
