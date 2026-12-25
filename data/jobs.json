@@ -1,32 +1,9 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-25 23:09",
- "count": 12,
+ "updated": "2026-12-26 04:14",
+ "count": 11,
  "vacs": [
-  {
-   "org": "IPPB",
-   "post": "Cyber Security Experts (On Contract Basis)",
-   "postTa": "சைபர் செக்யூரிட்டி நிபுணர்கள் (ஒப்பந்த அடிப்படையில்)",
-   "total": "Various",
-   "start": "2026-12-05",
-   "last": "2026-12-25",
-   "qual": "",
-   "age": "",
-   "fee": "",
-   "docs": [
-    "Photograph / புகைப்படம்",
-    "Signature / கையொப்பம்"
-   ],
-   "notifyUrl": "https://ibpsreg.ibps.in/ippbcsenov26/",
-   "applyUrl": "https://ibpsreg.ibps.in/ippbcsenov26/",
-   "note": "Recruitment is on a contract basis.",
-   "cat": "bank",
-   "siteId": "s22",
-   "source": "auto-page",
-   "added": "2026-12-09",
-   "id": "a81fbab75ef"
-  },
   {
    "org": "SBI",
    "post": "Specialist Cadre Officer (Circle Defence Banking Advisor / Circle Advisor CAPF)",
