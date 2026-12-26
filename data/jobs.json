@@ -1,8 +1,8 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-26 21:45",
- "count": 11,
+ "updated": "2026-12-27 02:18",
+ "count": 14,
  "vacs": [
   {
    "org": "SBI",
@@ -69,6 +69,52 @@
    "source": "auto-page",
    "added": "2026-12-18",
    "id": "a510d0fbfb1"
+  },
+  {
+   "org": "BOM",
+   "post": "Generalist Officers in Scale II",
+   "postTa": "ஜெனரலிஸ்ட் ஆபீசர்ஸ் (ஸ்கேல் II)",
+   "total": "Various",
+   "start": "2026-12-16",
+   "last": "2026-12-31",
+   "qual": "",
+   "age": "",
+   "fee": "",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
+   "applyUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
+   "note": "Closure of registration and fee payment is 31/12/2026; last date for printing application is 15/01/2027.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2026-12-27",
+   "id": "a63201e8627"
+  },
+  {
+   "org": "RCF",
+   "post": "Various Posts",
+   "postTa": "பல்வேறு பணியிடங்கள்",
+   "total": "Various",
+   "start": "2026-12-19",
+   "last": "2027-01-02",
+   "qual": "",
+   "age": "",
+   "fee": "",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/rcflvapdec26/",
+   "applyUrl": "https://ibpsreg.ibps.in/rcflvapdec26/",
+   "note": "Last date for printing application is 17-01-2027",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2026-12-27",
+   "id": "ac1ffbb41cb"
   },
   {
    "org": "DPA",
@@ -161,6 +207,29 @@
    "source": "auto-page",
    "added": "2026-12-25",
    "id": "a1cfec95cb7"
+  },
+  {
+   "org": "IPPB",
+   "post": "Junior Associate (No Scale) and Assistant Manager (Scale-I) on Deputation Basis",
+   "postTa": "ஜூனியர் அசோசியேட் மற்றும் உதவி மேலாளர் (பணி அயர்வு அடிப்படையில்)",
+   "total": "Not mentioned",
+   "start": "2026-12-21",
+   "last": "2027-01-10",
+   "qual": "",
+   "age": "",
+   "fee": "",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/ippblmay26/",
+   "applyUrl": "https://ibpsreg.ibps.in/ippblmay26/",
+   "note": "Recruitment is on a deputation basis; last date for printing application is 2027-01-25.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2026-12-27",
+   "id": "ade4d4d3005"
   },
   {
    "org": "SBI",
@@ -318,7 +387,7 @@
   {
    "source": "IBPS",
    "status": "ok",
-   "added": 0
+   "added": 3
   },
   {
    "source": "SBI Careers",
@@ -336,5 +405,5 @@
    "added": 0
   }
  ],
- "ai_calls": 1
+ "ai_calls": 3
 }
