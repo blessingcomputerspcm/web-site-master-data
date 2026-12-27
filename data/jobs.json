@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-27 06:03",
+ "updated": "2026-12-27 12:32",
  "count": 14,
  "vacs": [
   {
@@ -346,7 +346,7 @@
   },
   {
    "source": "Madras High Court",
-   "status": "page not readable (ReadTimeout)",
+   "status": "ok",
    "added": 0
   },
   {
@@ -405,5 +405,5 @@
    "added": 0
   }
  ],
- "ai_calls": 0
+ "ai_calls": 1
 }
