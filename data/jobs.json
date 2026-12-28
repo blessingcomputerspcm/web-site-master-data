@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-28 11:27",
+ "updated": "2026-12-28 21:44",
  "count": 14,
  "vacs": [
   {
@@ -405,5 +405,5 @@
    "added": 0
   }
  ],
- "ai_calls": 2
+ "ai_calls": 1
 }
