@@ -1,8 +1,8 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-29 21:58",
- "count": 14,
+ "updated": "2026-12-30 04:12",
+ "count": 15,
  "vacs": [
   {
    "org": "SBI",
@@ -321,6 +321,32 @@
    "source": "auto-page",
    "added": "2026-12-24",
    "id": "af68fd117a4"
+  },
+  {
+   "org": "Madras High Court",
+   "post": "Junior Transcriptor, Transport Assistant, Photocopier Operator & Bearer",
+   "postTa": "இளநிலை டிரான்ஸ்கிரிப்டர், போக்குவரத்து உதவியாளர், ஜெராக்ஸ் ஆபரேட்டர் மற்றும் பரிசாரகர்",
+   "total": "143",
+   "start": "2026-12-27",
+   "last": "2027-01-27",
+   "qual": "Refer notification",
+   "age": "18 to 35 years (UR), up to 40 years (Reserved) as on 01.07.2026",
+   "fee": "Refer notification (Separate fee for each post for non-exempted candidates)",
+   "docs": [
+    "Educational qualification certificate / கல்வித் தகுதி சான்றிதழ்",
+    "Technical qualification certificate / தொழில்நுட்ப தகுதி சான்றிதழ்",
+    "Community certificate / சாதிச் சான்றிதழ்",
+    "Disability certificate / மாற்றுத்திறனாளி சான்றிதழ்",
+    "PSTM certificate / தமிழ் வழிக் கல்விச் சான்றிதழ்"
+   ],
+   "notifyUrl": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION for Junior Transcriptor, Bearer, Transport Assistant -2026.pdf",
+   "applyUrl": "https://www.mhc.tn.gov.in",
+   "note": "Last date to submit online application is 27/01/2027 and fee payment is 28/01/2027. Apply via desktop/laptop only.",
+   "cat": "tn",
+   "siteId": "s5",
+   "source": "auto-page",
+   "added": "2026-12-30",
+   "id": "aa177dc6ad1"
   }
  ],
  "report": [
@@ -347,7 +373,7 @@
   {
    "source": "Madras High Court",
    "status": "ok",
-   "added": 0
+   "added": 1
   },
   {
    "source": "Kerala PSC",
@@ -371,7 +397,7 @@
   },
   {
    "source": "India Post GDS",
-   "status": "ok",
+   "status": "page not readable (HTTPError)",
    "added": 0
   },
   {
@@ -405,5 +431,5 @@
    "added": 0
   }
  ],
- "ai_calls": 1
+ "ai_calls": 4
 }
