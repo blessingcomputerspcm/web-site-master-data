@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-30 04:12",
+ "updated": "2026-12-30 08:59",
  "count": 15,
  "vacs": [
   {
@@ -373,7 +373,7 @@
   {
    "source": "Madras High Court",
    "status": "ok",
-   "added": 1
+   "added": 0
   },
   {
    "source": "Kerala PSC",
@@ -397,7 +397,7 @@
   },
   {
    "source": "India Post GDS",
-   "status": "page not readable (HTTPError)",
+   "status": "ok",
    "added": 0
   },
   {
@@ -431,5 +431,5 @@
    "added": 0
   }
  ],
- "ai_calls": 4
+ "ai_calls": 1
 }
