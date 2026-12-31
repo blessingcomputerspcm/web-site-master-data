@@ -1,8 +1,8 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-31 06:34",
- "count": 15,
+ "updated": "2026-12-31 13:29",
+ "count": 16,
  "vacs": [
   {
    "org": "SBI",
@@ -184,6 +184,30 @@
    "source": "auto-page",
    "added": "2026-12-18",
    "id": "aeb59f1af52"
+  },
+  {
+   "org": "Southern Railway",
+   "post": "Senior Residents in Cardiac Unit",
+   "postTa": "சீனியர் ரெசிடென்ட் மருத்துவர் (கார்டியாக் பிரிவு)",
+   "total": "5",
+   "start": "2026-12-30",
+   "last": "2027-01-08",
+   "qual": "PG Degree / DM / DNB / Diploma in concerned specialty (or MBBS with 3 years experience)",
+   "age": "Up to 33 yrs for PG, 35 yrs for Post-Doctoral (SC/ST +5, OBC +3 yrs)",
+   "fee": "Nil",
+   "docs": [
+    "Educational certificates / கல்விச் சான்றிதழ்கள்",
+    "Experience certificate / பணி அனுபவச் சான்றிதழ்",
+    "Community certificate / சாதிச் சான்றிதழ்"
+   ],
+   "notifyUrl": "https://www.rrcmas.in/downloads/notification_Sr.Residency.pdf",
+   "applyUrl": "https://www.rrcmas.in",
+   "note": "Selection will be through interview. Contractual appointment for maximum period of 3 years.",
+   "cat": "rail",
+   "siteId": "s21",
+   "source": "auto-page",
+   "added": "2026-12-31",
+   "id": "ad14823fa1e"
   },
   {
    "org": "RCF",
@@ -377,7 +401,7 @@
   },
   {
    "source": "Kerala PSC",
-   "status": "ok",
+   "status": "page not readable (ConnectionError)",
    "added": 0
   },
   {
@@ -408,7 +432,7 @@
   {
    "source": "RRC Southern Railway",
    "status": "ok",
-   "added": 0
+   "added": 1
   },
   {
    "source": "IBPS",
@@ -431,5 +455,5 @@
    "added": 0
   }
  ],
- "ai_calls": 3
+ "ai_calls": 5
 }
