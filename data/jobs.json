@@ -1,98 +1,9 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-31 21:47",
+ "updated": "2027-01-01 04:12",
  "count": 16,
  "vacs": [
-  {
-   "org": "SBI",
-   "post": "Specialist Cadre Officer (Circle Defence Banking Advisor / Circle Advisor CAPF)",
-   "postTa": "ஸ்பெஷலிஸ்ட் கேடர் அதிகாரி (சர்க்கிள் டிஃபென்ஸ் பேங்கிங் அட்வைசர் / சர்க்கிள் அட்வைசர் சிஏபிஎஃப்)",
-   "total": "Not Mentioned",
-   "start": "",
-   "last": "2026-12-31",
-   "qual": "Not Mentioned",
-   "age": "Not Mentioned",
-   "fee": "Not Mentioned",
-   "docs": [
-    "Photograph / புகைப்படம்",
-    "Signature / கையொப்பம்"
-   ],
-   "notifyUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply",
-   "applyUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply",
-   "note": "Engagement of Specialist Cadre Officer on Fixed Term Employment Basis (Advt No. CRPD/SCO/2026-27/33).",
-   "cat": "bank",
-   "siteId": "s23",
-   "source": "auto-page",
-   "added": "2026-12-11",
-   "id": "a379b4b74aa"
-  },
-  {
-   "org": "SBI",
-   "post": "Specialist Cadre Officer - DGM (Incident Response)",
-   "postTa": "ஸ்பெஷலிஸ்ட் கேடர் அதிகாரி - டிஜிஎம் (இன்சிடென்ட் ரெஸ்பான்ஸ்)",
-   "total": "Not Mentioned",
-   "start": "",
-   "last": "2026-12-31",
-   "qual": "",
-   "age": "",
-   "fee": "",
-   "docs": [],
-   "notifyUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
-   "applyUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
-   "note": "Engagement on Fixed Term Employment Basis (Advertisement No: CRPD/SCO/2026-27/35).",
-   "cat": "bank",
-   "siteId": "s23",
-   "source": "auto-page",
-   "added": "2026-12-11",
-   "id": "a53a75f22aa"
-  },
-  {
-   "org": "CRNSSBL",
-   "post": "Junior Officers (Clerical Grade)",
-   "postTa": "இளநிலை அலுவலர் (எழுத்தர் நிலை)",
-   "total": "",
-   "start": "2026-12-12",
-   "last": "2026-12-31",
-   "qual": "",
-   "age": "",
-   "fee": "",
-   "docs": [
-    "Photograph / புகைப்படம்",
-    "Signature / கையொப்பம்"
-   ],
-   "notifyUrl": "https://ibpsreg.ibps.in/crnssbloct26/",
-   "applyUrl": "https://ibpsreg.ibps.in/crnssbloct26/",
-   "note": "Online registration and fee payment closes on 31/12/2026 at 05:00 PM.",
-   "cat": "bank",
-   "siteId": "s22",
-   "source": "auto-page",
-   "added": "2026-12-18",
-   "id": "a510d0fbfb1"
-  },
-  {
-   "org": "BOM",
-   "post": "Generalist Officers in Scale II",
-   "postTa": "ஜெனரலிஸ்ட் ஆபீசர்ஸ் (ஸ்கேல் II)",
-   "total": "Various",
-   "start": "2026-12-16",
-   "last": "2026-12-31",
-   "qual": "",
-   "age": "",
-   "fee": "",
-   "docs": [
-    "Photograph / புகைப்படம்",
-    "Signature / கையொப்பம்"
-   ],
-   "notifyUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
-   "applyUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
-   "note": "Closure of registration and fee payment is 31/12/2026; last date for printing application is 15/01/2027.",
-   "cat": "bank",
-   "siteId": "s22",
-   "source": "auto-page",
-   "added": "2026-12-27",
-   "id": "a63201e8627"
-  },
   {
    "org": "RCF",
    "post": "Various Posts",
@@ -302,6 +213,29 @@
    "id": "a2c055ab91a"
   },
   {
+   "org": "OICL",
+   "post": "Administrative Officers (Scale-I)",
+   "postTa": "நிர்வாக அதிகாரி (ஸ்கேல்-I)",
+   "total": "596",
+   "start": "2026-12-29",
+   "last": "2027-01-12",
+   "qual": "",
+   "age": "",
+   "fee": "",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/oiclaoapr26/",
+   "applyUrl": "https://ibpsreg.ibps.in/oiclaoapr26/",
+   "note": "Last date for printing application is 27/01/2027.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2027-01-01",
+   "id": "a5fc1beda2b"
+  },
+  {
    "org": "Canara Bank",
    "post": "Internal Ombudsman and Chief Digital Officer (Contract Basis)",
    "postTa": "உள் குறைதீர்ப்பாளர் மற்றும் தலைமை டிஜிட்டல் அதிகாரி (ஒப்பந்த அடிப்படை)",
@@ -323,6 +257,75 @@
    "source": "auto-page",
    "added": "2026-12-25",
    "id": "ae34e23de6f"
+  },
+  {
+   "org": "UIICL",
+   "post": "Assistant",
+   "postTa": "உதவியாளர் (Assistant)",
+   "total": "Not mentioned",
+   "start": "2026-12-26",
+   "last": "2027-01-14",
+   "qual": "Refer notification",
+   "age": "Refer notification",
+   "fee": "Refer notification",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/uiiclajul26/",
+   "applyUrl": "https://ibpsreg.ibps.in/uiiclajul26/",
+   "note": "Last date for editing application details and fee payment is 14/01/2027.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2027-01-01",
+   "id": "a2934aa61e9"
+  },
+  {
+   "org": "NaBFID",
+   "post": "Officers (Senior Analyst Grade) on Full Term (Regular Basis)",
+   "postTa": "அதிகாரிகள் (சீனியர் அனலிஸ்ட் நிலை - முழு நேரப் பணி)",
+   "total": "Not mentioned",
+   "start": "2026-12-31",
+   "last": "2027-01-21",
+   "qual": "Refer notification",
+   "age": "Refer notification",
+   "fee": "Refer notification",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/nabsagnov26/",
+   "applyUrl": "https://ibpsreg.ibps.in/nabsagnov26/",
+   "note": "Advt No: NaBFID/REC/SNA/2026-27/01. Last date for fee payment is 21-01-2027.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2027-01-01",
+   "id": "a0bb2b68add"
+  },
+  {
+   "org": "NaBFID",
+   "post": "Officers (Senior Analyst Grade) on Fixed Term Basis",
+   "postTa": "அதிகாரிகள் (சீனியர் அனலிஸ்ட் கிரேடு - ஒப்பந்த அடிப்படையில்)",
+   "total": "Not Mentioned",
+   "start": "2026-12-31",
+   "last": "2027-01-21",
+   "qual": "Refer notification",
+   "age": "Refer notification",
+   "fee": "Refer notification",
+   "docs": [
+    "Photograph / புகைப்படம்",
+    "Signature / கையொப்பம்"
+   ],
+   "notifyUrl": "https://ibpsreg.ibps.in/naboftnov26/",
+   "applyUrl": "https://ibpsreg.ibps.in/naboftnov26/",
+   "note": "Recruitment is on Fixed Term Basis (On Contract). Advertisement No: NaBFID/REC/SNA/2026-27/02.",
+   "cat": "bank",
+   "siteId": "s22",
+   "source": "auto-page",
+   "added": "2027-01-01",
+   "id": "ada840ae0c6"
   },
   {
    "org": "RRC Southern Railway",
@@ -436,8 +439,8 @@
   },
   {
    "source": "IBPS",
-   "status": "page not readable (SSLError)",
-   "added": 0
+   "status": "ok",
+   "added": 4
   },
   {
    "source": "SBI Careers",
@@ -455,5 +458,5 @@
    "added": 0
   }
  ],
- "ai_calls": 1
+ "ai_calls": 4
 }
