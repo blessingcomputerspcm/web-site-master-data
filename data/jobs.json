@@ -1,7 +1,7 @@
 {
  "app": "WebSiteMaster",
  "version": 1,
- "updated": "2026-12-31 13:29",
+ "updated": "2026-12-31 21:47",
  "count": 16,
  "vacs": [
   {
@@ -401,7 +401,7 @@
   },
   {
    "source": "Kerala PSC",
-   "status": "page not readable (ConnectionError)",
+   "status": "ok",
    "added": 0
   },
   {
@@ -432,11 +432,11 @@
   {
    "source": "RRC Southern Railway",
    "status": "ok",
-   "added": 1
+   "added": 0
   },
   {
    "source": "IBPS",
-   "status": "ok",
+   "status": "page not readable (SSLError)",
    "added": 0
   },
   {
@@ -455,5 +455,5 @@
    "added": 0
   }
  ],
- "ai_calls": 5
+ "ai_calls": 1
 }
